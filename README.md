@@ -1,9 +1,43 @@
-A ideia principal do projeto é um programa informativo estilo guia/wiki do jogo eletrônico Rain World.
-O Projeto foi desenvolvido na linguagem Java, utilizando o software de desenvolvimento Apache NetBEans e utiliza listas, métodos de troca de tela dinâmicos,
-modelo e base de dados, filtros, pesquisa em tempo real e mais.
-Foram usados imagens e ícones oficiais do jogo neste projeto, adquiridos na Wiki oficial de Rain World. Esse programa não tem a intenção de monetização e venda
-por cima dos trabalhos da Videocult e Akapura Games, apenas para fins acadêmicos!
+# Guia & Wiki de Rain World (Java Swing)
 
-Originalmente, o projeto iria se constituir em 5 telas: bestiário, campanhas, regiões, conquistas e calculador karma, mas devido ao tempo curto e contra-tempos
-durante o desenvolvimento do projeto, ele se encontra incompleto, sem a implementação da tela "calculador karma" e alguns cadastros na tela "região" e "conquistas",
-mas demonstra ter estrutura de classes e métodos que funcionam.
+# Sobre o Projeto
+Um programa informativo em formato de guia/wiki interativo inspirado no jogo eletrônico *Rain World*. O objetivo principal é catalogar dados de criaturas, regiões e mecânicas do jogo através de uma interface de terminal temática.
+
+O projeto foi desenvolvido em **Java** utilizando o **Apache NetBeans**, aplicando o padrão de arquitetura **MVC (Model-View-Controller)**.
+
+> **Nota sobre Direitos Autorais:** Este projeto utiliza imagens e ícones oficiais obtidos na Wiki oficial de Rain World. O programa foi desenvolvido **exclusivamente para fins acadêmicos e sem fins lucrativos**, respeitando os direitos autorais da *Videocult* e *Akupara Games*.
+
+---
+
+# Tecnologias e Funcionalidades
+
+# Tecnologias Utilizadas
+* **Linguagem:** Java (JDK 8 ou superior)
+* **Interface Gráfica:** Java Swing
+* **IDE:** Apache NetBeans
+
+# Principais Mecânicas e Funcionalidades
+* **Navegação Dinâmica:** Sistema de troca de painéis (`JPanel`) no mesmo container (`jDesktop`) mantendo a resolução adaptativa.
+* **Bestiário Completo:** 57 criaturas cadastradas com atributos de nome, tipo, ameaça, descrição, dica de combate e ícone redimensionado em tempo real.
+* **Busca em Tempo Real:** Filtro textual dinâmico utilizando `DocumentListener` na barra de pesquisa.
+* **Filtros Combinados:** Filtragem por categorias (*Lagartos, Artrópodes, Plantas, Especiais, Outros*) e níveis de ameaça (*Pacífico, Hostil, Agressivo*).
+* **Estrutura MVC:** Separação clara entre as telas (Visão), controladores de regra de negócio e os modelos de dados.
+
+---
+
+# Status do Projeto
+O projeto se encontra em estado funcional demonstrativo. Devido a limitações de tempo e cronograma acadêmico:
+- [x] Tela de Bestiário (100% funcional com busca, filtros e 57 cadastros)
+- [x] Tela de Campanhas
+- [x] Navegação e estrutura base das telas
+- [ ] Tela de Regiões (Estrutura funcional, cadastros parciais)
+- [ ] Tela de Conquistas (Estrutura funcional, cadastros parciais)
+- [ ] Calculador de Karma (Pendente de implementação)
+
+---
+
+# Como Executar o Projeto
+
+1. Clone este repositório:
+   ```bash
+   git clone [https://github.com/seu-usuario/seu-repositorio.git](https://github.com/seu-usuario/seu-repositorio.git)
