@@ -36,6 +36,12 @@ O projeto se encontra em estado funcional demonstrativo. Devido a limitações d
 
 ---
 
+### Demonstração em Vídeo
+
+[Assista ao vídeo no YouTube]([https://youtu.be](https://youtu.be/_vtL7gbONCE))
+
+> ⚠️ **Importante:** Por ser longo, o vídeo foi acelerado para atender às regras da plataforma. **Assista na velocidade 0.5x** para vê-lo na velocidade original.
+
 # Como Executar o Projeto
 
 1. Clone este repositório:
